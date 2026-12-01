@@ -9,4 +9,4 @@ This repository holds the release builds of **Dynamic Island for Windows**, a fl
 
 Both are self-contained, so you don't need to install .NET. They need Windows 10 (1803 or later) or Windows 11, 64-bit. The app isn't code-signed yet, so if Windows SmartScreen appears, choose **More info › Run anyway**.
 
-Built by Imran Shaikh, with Claude Code · © 2026 Imran Shaikh · [Buy me a coffee](https://paypal.me/immoreen)
+Built by Imran Shaikh, with Claude Code · © 2026 Imran Shaikh · [Buy me a coffee](https://buymeacoffee.com/imranshaikh)
